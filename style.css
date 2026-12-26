@@ -1,0 +1,330 @@
+*{
+    
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    border:border-box;
+    
+}
+
+.navbar{
+    height:80px;
+    color: #282c3f;
+    
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.nav-logo{
+    height:35px;
+    width:50px;
+    
+}
+.logo{
+    background-image: url("myntralogo.jpg");
+    height:60px;
+    position: relative;
+    bottom:15px;
+    background-size: cover;
+    width:100%;
+}
+.nav-search{
+   width:500px;
+   height:40px;
+   display:flex;
+   justify-content: center;
+   background-color:#F5F5F6;
+}
+.search-icon{
+    width:40px;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+
+}
+.nav-search input{
+    flex:1;
+    height:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+}
+sup{
+    color:#FF3F6C;
+}
+.nav-actions{
+    position: relative;
+    margin-top: 10px;
+    height:40px;
+    width : 170px;
+    display: flex;
+    justify-content:space-evenly;
+
+    color:#000000;
+}
+
+.profile-icon i{
+    position:relative;
+    left:15px;
+}
+.wishlist-icon i{
+    position:relative;
+    left:15px;
+    
+}
+.bag-icon i{
+    position :relative;
+    left:5px;
+    
+}
+.wishlist-icon{
+    margin-left:15px;
+}
+.bag-icon{
+    margin-left:20px;
+
+}
+.hero-section{
+    height: 360px;
+    
+    margin:15px 0px;
+    width: 1123px;
+}
+.hero-section ul{
+    height:25px;
+    width: 1400px;
+    margin:20px 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image{
+    height:300px;
+    width: 1400px;
+    background-image:url(".vscode/uspolo.jpg");
+    background-size:cover;
+
+}
+.offer{
+    height:115px;
+    width: 1400px;
+    background-image: url(".vscode/offer.png");
+    background-size: cover;
+    position:relative;
+    left : 50px;
+
+}
+.banner-title{
+    margin-top: 40px;
+    height : 100px;
+    width:1440px;
+
+}
+.banner-container{
+    height:35px;
+    width:1400px;
+    color:#3E4152;
+    padding:50px 0px 10px 30px;
+    margin-left:20px;
+    font-size:30px;
+}
+h4{
+    letter-spacing: 7px;
+}
+
+.middle-content{
+  display:flex;
+  justify-content: space-evenly;
+}
+
+.box1{
+    margin-top:70px;
+    margin-left: 50px;
+    height:180px;
+    width:250px;
+}
+.activewear{
+    height:350px;
+    width: 250px;
+    background-image: url(".vscode/box1.webp");
+    background-size:cover;
+    
+}
+.box2{
+    margin-top:70px;
+    margin-left: 50px;
+    height:180px;
+    width:250px;
+}
+.casualwear{
+    height:350px;
+    width: 250px;
+    background-image: url(".vscode/mensactive.webp");
+    background-size:cover;
+    
+}
+.box3{
+    margin-top:70px;
+    margin-left: 50px;
+    height:180px;
+    width:250px;
+}
+.westernwear{
+    height:350px;
+    width: 250px;
+    background-image: url(".vscode/JhNKQ41j_24d47e2ee4844ac7a04ca6065891815f.webp");
+    background-size:cover;
+    
+}
+.box4{
+    margin-top:70px;
+    margin-left: 50px;
+    height:180px;
+    width:250px;
+}
+.sportswear{
+    height:350px;
+    width: 250px;
+    background-image: url(".vscode/TaRkAho2_e1da787543e54a27ae8cf3dabdb9652f.webp");
+    background-size:cover;
+    
+}
+.box5{
+    margin-top:70px;
+    margin-left: 50px;
+    height:180px;
+    width:250px;
+}
+.loungewear{
+    height:350px;
+    width: 250px;
+    background-image: url(".vscode/bags.webp");
+    background-size:cover;
+    margin-right:50px;
+    
+}
+.middle-content2{
+  margin-top: 100px;
+  margin-left:38px;
+  display:flex;
+  justify-content: space-evenly;
+  
+}
+.box6{
+    margin-top:70px;
+    
+    height:180px;
+    width:250px;
+}
+.lingeriewear{
+    height:350px;
+    width: 250px;
+    background-image: url(".vscode/lingerie.webp");
+    background-size:cover;
+    margin-right:50px;
+    
+}
+.box7{
+    margin-top:70px;
+    
+    height:180px;
+    width:250px;
+}
+.innerwear{
+    height:350px;
+    width: 250px;
+    
+    background-image: url(".vscode/watches.webp");
+    background-size:cover;
+    margin-right:50px;
+    
+}
+.box8{
+    margin-top:70px;
+    
+    height:180px;
+    width:250px;
+}
+.grooming{
+    height:350px;
+    width: 250px;
+    
+    background-image: url(".vscode/grooming.webp");
+    background-size:cover;
+    margin-right:50px;
+    
+}
+.box9{
+    margin-top:70px;
+    
+    height:180px;
+    width:250px;
+}
+.BEAUTY{
+    height:350px;
+    width: 250px;
+    
+    background-image: url(".vscode/beauty & makeup.webp");
+    background-size:cover;
+    margin-right:50px;
+    
+}
+.box10{
+    margin-top:70px;
+    
+    height:180px;
+    width:250px;
+}
+.kids{
+    height:350px;
+    width: 250px;
+    
+    background-image: url(".vscode/womens footwear.webp");
+    background-size:cover;
+    margin-right:50px;
+    
+}
+.searches p{
+    color:#696b79;
+}
+footer{
+    margin :200px 0px 0px 50px;
+
+}
+footer p{
+    color:#282c3f;
+    font:12px;
+}
+.anchortags {
+    margin-top:20px;   
+}
+.anchortags a{
+     text-decoration: none;
+     color:#696B79;
+     
+}
+.popularsearches a:not(:last-child)::after {
+    content: "|";
+    margin: 0 8px;
+    color: #696e79;
+}
+.info-section{
+    display:flex;
+    margin:40px 0px 70px 0px;
+    font:16px;
+    color:#696B79;
+    
+}
+.copyright{
+    margin:0px 0px 0px 250px;
+    color:#94969f;
+    display:flex;
+}
+.shortinfo{
+    margin-left:500px;
+}
+.closurepara{
+    color:#96949f;
+    margin-top:20px;
+    font:20px;
+    word-spacing: 5px;
+}
