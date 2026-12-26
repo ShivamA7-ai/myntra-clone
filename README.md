@@ -1,35 +1,31 @@
 # Myntra Clone 👗
 
-A front-end clone of the **Myntra shopping website**, developed using HTML and CSS. This project recreates the look and feel of an online fashion shopping platform with a navigation bar, search section, promotional banners, fashion categories, and footer.
+A front-end clone of the Myntra website built using HTML and CSS. This project recreates the basic look and feel of an online fashion shopping website.
 
-## 🚀 Live Demo
+## 🌐 Live Demo
 
-**[Visit Myntra Clone](https://shivama7-ai.github.io/myntra-clone/)**
-
-## 📸 Project Preview
-
-Visit the live demo to explore the website.
+[Visit Myntra Clone](https://shivama7-ai.github.io/myntra-clone/)
 
 ## ✨ Features
 
 - Myntra-inspired navigation bar
 - Search bar interface
-- Men, Women, Kids, Home, Beauty and Gen-Z navigation
+- Navigation categories: Men, Women, Kids, Home, Beauty and Gen-Z
 - Promotional banners and offers
-- Fashion and shopping category sections
+- Product and category sections
 - Popular searches section in the footer
 - Custom images and logo
-- Font Awesome icons
+- Responsive layout elements
 
 ## 🛠️ Technologies Used
 
-- **HTML5** – Website structure
-- **CSS3** – Styling and layout
-- **Font Awesome 6.4.0** – Icons
-- **Git & GitHub** – Version control and project hosting
-- **GitHub Pages** – Website deployment
+- HTML5
+- CSS3
+- Font Awesome 6.4.0
+- Git and GitHub
+- GitHub Pages
 
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
 myntra-clone/
@@ -39,17 +35,11 @@ myntra-clone/
 ├── myntralogo.jpg
 ├── README.md
 ├── .nojekyll
-│
 └── .vscode/
-    ├── bags.webp
-    ├── beauty & makeup.webp
-    ├── box1.webp
-    ├── grooming.webp
-    ├── hero-section_img.webp
-    └── other image assets
+    └── Website images
 ```
 
-## 💻 How to Run Locally
+## 🚀 How to Run Locally
 
 1. Clone this repository:
 
@@ -57,20 +47,15 @@ myntra-clone/
    git clone https://github.com/ShivamA7-ai/myntra-clone.git
    ```
 
-2. Open the downloaded project folder in VS Code.
+2. Open the project folder in VS Code.
 3. Open `index.html` in your browser or use the Live Server extension.
 
 ## 🎯 Project Objective
 
-The main objective of this project is to gain practical experience in front-end web development, understand website layouts, improve CSS styling skills, and learn how to deploy projects using GitHub Pages.
+The objective of this project is to improve my front-end development skills by creating a shopping website interface using HTML and CSS.
 
 ## 👨‍💻 Author
 
-**Shivam Aawakale**
+**Shivam Awakale**
 
-- GitHub: [@ShivamA7-ai](https://github.com/ShivamA7-ai)
-- Project Repository: [Myntra Clone](https://github.com/ShivamA7-ai/myntra-clone)
-
----
-
-⭐ If you find this project interesting, consider giving it a star!
+GitHub: [ShivamA7-ai](https://github.com/ShivamA7-ai)
